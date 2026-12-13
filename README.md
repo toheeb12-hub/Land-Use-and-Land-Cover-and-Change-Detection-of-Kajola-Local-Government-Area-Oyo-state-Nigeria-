@@ -111,7 +111,8 @@ The final cartographic output combines three maps:
 
 **Map 3:** Kajola LGA Land Use and Land Cover Change Detection Map (2013–2024).
 
-![Kajola LULC Mapping and Change Detection](maps/Screenshot_20261212_201636.jpg)
+<img width="2245" height="1587" alt="ds" src="https://github.com/user-attachments/assets/894ab096-d40a-48d6-9b6c-01273cc3c795" />
+
 
 *Figure 1: Land-use and land cover distribution of Kajola LGA for 2013 and 2024, alongside the corresponding change-detection map.*
 
