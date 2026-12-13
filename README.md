@@ -4,7 +4,7 @@
 **Institution:** Ladoke Akintola University of Technology (LAUTECH), Nigeria
 **Course:** Remote Sensing I  
 **Course Code:** SVG 310  
-**Software:** ArcGIS  
+**Software:** ArcGIS Version 10.7.1
 **Study Area:** Kajola Local Government Area, Oyo State, Nigeria  
 **Study Period:** 2013–2024
 
