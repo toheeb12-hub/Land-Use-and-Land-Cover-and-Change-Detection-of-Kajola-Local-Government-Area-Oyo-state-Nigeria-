@@ -31,7 +31,7 @@ The outputs provide a visual representation of the distribution of different lan
 | Parameter | Description |
 |---|---|
 | Data Provider | United States Geological Survey (USGS) |
-| Data Platform | USGS EarthExplorer |
+| Data Platform | USGS EarthExplorer  https://earthexplorer.usgs.gov/|
 | Data Type | Satellite imagery |
 | Study Area | Kajola LGA, Oyo State |
 | Mapping Years | 2013 and 2024 |
