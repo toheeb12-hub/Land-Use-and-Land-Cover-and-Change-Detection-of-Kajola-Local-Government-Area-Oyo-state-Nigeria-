@@ -1,9 +1,9 @@
-# Land-Use-and-Land-Cover-and-Change-Detection-of-Kajola-Local-Government-Area-Oyo-state-Nigeria
+# Land Use and Land Cover and Change Detection of Kajola Local Government-Area Oyo state Nigeria
 ### Project Overview
 
-This project examined land-use and land-cover patterns in Kajola Local Government Area, Oyo State, Nigeria, for 2013 and 2024.
+This project examined land use and land cover patterns in Kajola Local Government Area, Oyo State, Nigeria, for 2013 and 2024.
 
-The project involved preparing thematic land-cover maps for the two periods and comparing their spatial patterns to identify changes over an 11-year interval. A change-detection map was also produced to communicate the observed differences in land-cover distribution.
+The project involved preparing thematic land cover maps for the two periods and comparing their spatial patterns to identify changes over an 11 year interval. A change-detection map was also produced to communicate the observed differences in land-cover distribution.
 
 ### Data Sources
 
@@ -12,8 +12,6 @@ The project involved preparing thematic land-cover maps for the two periods and 
 - **Dataset:** Land-use and land-cover-related satellite imagery
 - **Study area:** Kajola Local Government Area, Oyo State, Nigeria
 - **Comparison periods:** 2013 and 2024
-
-*The satellite sensor, imagery product and acquisition dates should be added once confirmed.*
 
 ### Software and Tools
 
@@ -33,7 +31,7 @@ The project involved preparing thematic land-cover maps for the two periods and 
 7. **Cartographic design:** Prepared the final thematic maps and supporting map elements.
 8. **Map production:** Exported the final maps for presentation and documentation.
 
-### Land-Cover Categories
+### Land Cover Categories
 
 The mapped categories include:
 
