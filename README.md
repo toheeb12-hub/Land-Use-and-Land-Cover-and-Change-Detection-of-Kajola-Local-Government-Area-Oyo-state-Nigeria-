@@ -1,53 +1,145 @@
-# Land Use and Land Cover and Change Detection of Kajola Local Government Area Oyo state Nigeria
-### Project Overview
+# Land Use and Land Cover and Change Detection of Kajola Local Government Area Oyo state, Nigeria, (2013–2024).
 
-This project examined land use and land cover patterns in Kajola Local Government Area, Oyo State, Nigeria, for 2013 and 2024.
+**Author:** Adeyemo Toheeb Omotoyosi  
+**Institution:** Ladoke Akintola University of Technology (LAUTECH), Nigeria
+**Course:** Remote Sensing I  
+**Course Code:** SVG 310  
+**Software:** ArcGIS  
+**Study Area:** Kajola Local Government Area, Oyo State, Nigeria  
+**Study Period:** 2013–2024
 
-The project involved preparing thematic land cover maps for the two periods and comparing their spatial patterns to identify changes over an 11 year interval. A change-detection map was also produced to communicate the observed differences in land-cover distribution.
+---
 
-### Data Sources
+## 1. PROJECT OVERVIEW
 
-- **Data provider:** United States Geological Survey (USGS)
-- **Data access platform:** USGS EarthExplorer
-- **Dataset:** Land-use and land-cover-related satellite imagery
-- **Study area:** Kajola Local Government Area, Oyo State, Nigeria
-- **Comparison periods:** 2013 and 2024
+This project focuses on the application of Geographic Information Systems (GIS) and remote sensing techniques to investigate land-use and land-cover patterns in Kajola Local Government Area, Oyo State, Nigeria.
 
-### Software and Tools
+The study examines land-cover conditions for 2013 and 2024, with the aim of identifying spatial variations and changes that occurred over an 11 years period.
 
-- ArcGIS
-- USGS EarthExplorer
-- Satellite imagery
-- GIS-based thematic mapping and change-detection tools
+Three major cartographic outputs were produced:
 
-### Methodology and Workflow
+- Land Use and Land Cover Map (2013).
+- Land Use and Land Cover Map (2024).
+- Land Use and Land Cover Change Detection Map (2013–2024).
 
-1. **Data acquisition:** Obtained the relevant satellite imagery through USGS EarthExplorer for the 2013 and 2024 periods.
-2. **Data preparation:** Organised the acquired imagery for GIS processing.
-3. **Land-cover mapping:** Prepared land-use and land-cover representations for both study periods.
-4. **Thematic representation:** Mapped the identified land-cover categories using distinct visual classes.
-5. **Temporal comparison:** Compared the 2013 and 2024 land-cover maps to examine spatial differences.
-6. **Change detection:** Produced a change-detection map illustrating the observed land-cover changes.
-7. **Cartographic design:** Prepared the final thematic maps and supporting map elements.
-8. **Map production:** Exported the final maps for presentation and documentation.
+The outputs provide a visual representation of the distribution of different land-cover categories and their spatial changes across the study area.
 
-### Land Cover Categories
+---
 
-The mapped categories include:
+## 2. DATA SOURCES
 
-- Agricultural land
-- Built-up areas
-- Natural vegetation
-- Water bodies
+| Parameter | Description |
+|---|---|
+| Data Provider | United States Geological Survey (USGS) |
+| Data Platform | USGS EarthExplorer |
+| Data Type | Satellite imagery |
+| Study Area | Kajola LGA, Oyo State |
+| Mapping Years | 2013 and 2024 |
+| Spatial Analysis | Land-cover mapping and change detection |
 
-### Final Maps
+---
 
-Add the original map exports below when uploaded:
+## 3. SOFTWARE AND TOOLS
 
-- `Kajola_LULC_2013.png`
-- `Kajola_LULC_2024.png`
-- `Kajola_LULC_Change_Detection_2013_2024.png`
+**Primary GIS Software:** ArcGIS
 
-### Project Significance
+The project involved the application of GIS tools for:
 
-Land-use and land-cover change analysis helps explain how landscapes evolve over time. The project demonstrates the use of remote sensing and GIS for monitoring land-cover patterns and supporting environmental assessment and land-use planning. 
+- Satellite imagery preparation and management.
+- Land-use and land-cover mapping.
+- Thematic classification and visualisation.
+- Comparative spatial analysis.
+- Land-cover change detection.
+- Cartographic map production.
+
+---
+
+## 4. LAND COVER CLASSES
+
+The project represents four major land cover categories:
+
+1. Agricultural Land
+2. Built-up Areas
+3. Natural Vegetation
+4. Water Bodies
+
+These categories were represented using thematic colours to distinguish their spatial distribution across the study area.
+
+---
+
+## 5. METHODOLOGY AND WORKFLOW
+
+The project followed a remote sensing and GIS workflow consisting of the following stages:
+
+### Stage 1: Satellite Data Acquisition
+
+Satellite imagery for the 2013 and 2024 mapping periods was obtained through the USGS EarthExplorer platform.
+
+### Stage 2: Data Preparation
+
+The acquired datasets were organised and prepared for GIS processing in ArcGIS.
+
+### Stage 3: Land-Use and Land-Cover Mapping
+
+The satellite imagery was used to develop thematic land cover maps representing the spatial distribution of the identified land-cover categories for both years.
+
+### Stage 4: Temporal Comparison
+
+The 2013 and 2024 land cover maps were examined comparatively to identify differences in land-cover distribution.
+
+### Stage 5: Change Detection
+
+A change detection map was produced to illustrate the spatial patterns of land-cover changes between the two periods.
+
+### Stage 6: Cartographic Visualisation
+
+The final map composition incorporated the three thematic outputs, legends, geographic coordinates, north arrow, scale bar and supporting project information.
+
+### Stage 7: Final Map Production
+
+The completed map layout was exported for academic presentation and geospatial documentation.
+
+---
+
+## 6. FINAL MAP OUTPUT
+
+The final cartographic output combines three maps:
+
+**Map 1:** Kajola LGA Land Use and Land Cover Map (2013).
+
+**Map 2:** Kajola LGA Land Use and Land Cover Map (2024).
+
+**Map 3:** Kajola LGA Land Use and Land Cover Change Detection Map (2013–2024).
+
+![Kajola LULC Mapping and Change Detection](maps/Screenshot_20261212_201636.jpg)
+
+*Figure 1: Land-use and land cover distribution of Kajola LGA for 2013 and 2024, alongside the corresponding change-detection map.*
+
+---
+
+## 7. PROJECT SIGNIFICANCE
+
+Land-use and land-cover change analysis provides an important means of understanding landscape transformation over time.
+
+This project demonstrates how remote sensing and GIS can be applied to monitor land-cover patterns and provide spatial information relevant to:
+
+- Environmental monitoring.
+- Agricultural land assessment.
+- Land-use planning.
+- Natural vegetation monitoring.
+- Sustainable land-resource management.
+
+---
+
+## 8. TECHNICAL SKILLS DEMONSTRATED
+
+- Geographic Information Systems (GIS).
+- ArcGIS.
+- Remote Sensing.
+- Satellite Data Acquisition.
+- Land Use and Land Cover Mapping.
+- Spatial Data Preparation.
+- Temporal Land-Cover Comparison.
+- Change Detection.
+- Thematic Cartography.
+- Geospatial Data Visualisation.
