@@ -1,0 +1,1 @@
+# Land-Use-and-Land-Cover-and-Change-Detection-of-Kajola-Local-Government-Area-Oyo-state-Nigeria-
