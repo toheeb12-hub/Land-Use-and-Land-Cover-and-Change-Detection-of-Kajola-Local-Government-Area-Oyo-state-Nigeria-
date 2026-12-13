@@ -1,4 +1,4 @@
-# Land Use and Land Cover and Change Detection of Kajola Local Government-Area Oyo state Nigeria
+# Land Use and Land Cover and Change Detection of Kajola Local Government Area Oyo state Nigeria
 ### Project Overview
 
 This project examined land use and land cover patterns in Kajola Local Government Area, Oyo State, Nigeria, for 2013 and 2024.
